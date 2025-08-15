@@ -1,0 +1,13 @@
+# Netlify config (Functions in /netlify/functions)
+[functions]
+  node_bundler = "esbuild"
+  directory = "netlify/functions"
+
+# Optional scheduled jobs (safe to keep)
+[[scheduled.functions]]
+  name = "news"
+  schedule = "*/10 * * * *"
+
+[[scheduled.functions]]
+  name = "sentiment"
+  schedule = "*/15 * * * *"
